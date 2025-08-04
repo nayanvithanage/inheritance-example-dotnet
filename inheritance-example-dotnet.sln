@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "inheritance-example-dotnet", "inheritance-example-dotnet.csproj", "{AEE2D6EC-39E5-67CA-FE00-B508D7BE667B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AEE2D6EC-39E5-67CA-FE00-B508D7BE667B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AEE2D6EC-39E5-67CA-FE00-B508D7BE667B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AEE2D6EC-39E5-67CA-FE00-B508D7BE667B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AEE2D6EC-39E5-67CA-FE00-B508D7BE667B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {021B8969-788E-419F-BCA9-FD12D64812A1}
+	EndGlobalSection
+EndGlobal

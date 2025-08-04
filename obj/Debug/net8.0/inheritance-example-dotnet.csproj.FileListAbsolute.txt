@@ -1,0 +1,14 @@
+D:\Code\Coding Foundation\inheritance-example-dotnet\bin\Debug\net8.0\inheritance-example-dotnet.exe
+D:\Code\Coding Foundation\inheritance-example-dotnet\bin\Debug\net8.0\inheritance-example-dotnet.deps.json
+D:\Code\Coding Foundation\inheritance-example-dotnet\bin\Debug\net8.0\inheritance-example-dotnet.runtimeconfig.json
+D:\Code\Coding Foundation\inheritance-example-dotnet\bin\Debug\net8.0\inheritance-example-dotnet.dll
+D:\Code\Coding Foundation\inheritance-example-dotnet\bin\Debug\net8.0\inheritance-example-dotnet.pdb
+D:\Code\Coding Foundation\inheritance-example-dotnet\obj\Debug\net8.0\inheritance-example-dotnet.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code\Coding Foundation\inheritance-example-dotnet\obj\Debug\net8.0\inheritance-example-dotnet.AssemblyInfoInputs.cache
+D:\Code\Coding Foundation\inheritance-example-dotnet\obj\Debug\net8.0\inheritance-example-dotnet.AssemblyInfo.cs
+D:\Code\Coding Foundation\inheritance-example-dotnet\obj\Debug\net8.0\inheritance-example-dotnet.csproj.CoreCompileInputs.cache
+D:\Code\Coding Foundation\inheritance-example-dotnet\obj\Debug\net8.0\inheritance-example-dotnet.dll
+D:\Code\Coding Foundation\inheritance-example-dotnet\obj\Debug\net8.0\refint\inheritance-example-dotnet.dll
+D:\Code\Coding Foundation\inheritance-example-dotnet\obj\Debug\net8.0\inheritance-example-dotnet.pdb
+D:\Code\Coding Foundation\inheritance-example-dotnet\obj\Debug\net8.0\inheritance-example-dotnet.genruntimeconfig.cache
+D:\Code\Coding Foundation\inheritance-example-dotnet\obj\Debug\net8.0\ref\inheritance-example-dotnet.dll
